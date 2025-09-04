@@ -18,6 +18,7 @@ class Customer extends Thread {
     TicketCounter counter;
     String customerName;
     int ticketsToBook;
+    
 
     Customer(TicketCounter counter, String customerName, int ticketsToBook) {
         this.counter = counter;
